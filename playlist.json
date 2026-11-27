@@ -9964,8 +9964,13 @@
     "has_checked_lastfm": true,
     "raw_lastfm_tags": [],
     "is_practicing": false,
-    "play_count": 0,
-    "play_history": [],
+    "play_count": 1,
+    "play_history": [
+      {
+        "date": "2026-11-27",
+        "url": "https://youtu.be/sdg_UivU5hA"
+      }
+    ],
     "added_date": "2026-11-18"
   },
   {
