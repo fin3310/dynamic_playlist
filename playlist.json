@@ -2198,8 +2198,12 @@
       "japan"
     ],
     "is_practicing": false,
-    "play_count": 3,
+    "play_count": 4,
     "play_history": [
+      {
+        "date": "2026-11-27",
+        "url": ""
+      },
       {
         "date": "2026-09-24",
         "url": "https://www.youtube.com/watch?v=P96POtTzEw0&t=4989s"
