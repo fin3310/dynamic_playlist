@@ -9815,8 +9815,12 @@
       "singer-songwriter"
     ],
     "is_practicing": false,
-    "play_count": 2,
+    "play_count": 3,
     "play_history": [
+      {
+        "date": "2026-11-29",
+        "url": ""
+      },
       {
         "date": "2026-08-27",
         "url": "https://www.youtube.com/watch?v=FUhBtxwoUeQ&t=3571s&pp=0gcJCTEAlc8ueATH"
