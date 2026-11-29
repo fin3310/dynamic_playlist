@@ -2862,8 +2862,12 @@
       "rock"
     ],
     "is_practicing": false,
-    "play_count": 2,
+    "play_count": 3,
     "play_history": [
+      {
+        "date": "2026-11-29",
+        "url": ""
+      },
       {
         "date": "2026-05-14",
         "url": ""
