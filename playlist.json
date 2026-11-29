@@ -8783,8 +8783,12 @@
       "female vocalists"
     ],
     "is_practicing": false,
-    "play_count": 1,
+    "play_count": 2,
     "play_history": [
+      {
+        "date": "2026-11-29",
+        "url": ""
+      },
       {
         "date": "2026-10-30",
         "url": "https://www.youtube.com/watch?v=O42DAOeJ3jU&t=1186s"
