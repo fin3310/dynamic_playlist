@@ -868,8 +868,12 @@
       "female vocalists"
     ],
     "is_practicing": false,
-    "play_count": 6,
+    "play_count": 7,
     "play_history": [
+      {
+        "date": "2026-12-03",
+        "url": ""
+      },
       {
         "date": "2026-09-03",
         "url": "https://www.youtube.com/watch?v=0GqZr2iPkYc&t=6345s"
@@ -4021,8 +4025,12 @@
     "has_checked_lastfm": true,
     "raw_lastfm_tags": [],
     "is_practicing": false,
-    "play_count": 5,
+    "play_count": 6,
     "play_history": [
+      {
+        "date": "2026-12-03",
+        "url": ""
+      },
       {
         "date": "2026-07-26",
         "url": "https://www.youtube.com/watch?v=SZknLTkQBcE&t=10691s"
@@ -6332,8 +6340,13 @@
       "female vocalists"
     ],
     "is_practicing": false,
-    "play_count": 0,
-    "play_history": [],
+    "play_count": 1,
+    "play_history": [
+      {
+        "date": "2026-12-03",
+        "url": "https://www.youtube.com/watch?v=EKRJ-rdXgVE"
+      }
+    ],
     "added_date": "2026-07-01"
   },
   {
@@ -7218,8 +7231,13 @@
       "taiwan"
     ],
     "is_practicing": false,
-    "play_count": 0,
-    "play_history": [],
+    "play_count": 1,
+    "play_history": [
+      {
+        "date": "2026-12-03",
+        "url": ""
+      }
+    ],
     "added_date": "2026-07-01"
   },
   {
@@ -7638,8 +7656,12 @@
       "christmas"
     ],
     "is_practicing": false,
-    "play_count": 1,
+    "play_count": 2,
     "play_history": [
+      {
+        "date": "2026-12-03",
+        "url": ""
+      },
       {
         "date": "2026-03-03",
         "url": "https://www.youtube.com/watch?v=w_LT_8mrU9Y&t=5336s"
@@ -9079,8 +9101,12 @@
       "singer-songwriter"
     ],
     "is_practicing": false,
-    "play_count": 1,
+    "play_count": 2,
     "play_history": [
+      {
+        "date": "2026-12-03",
+        "url": ""
+      },
       {
         "date": "2026-11-12",
         "url": "https://www.youtube.com/watch?v=7nQ_2mlxkzI&t=3932s"
