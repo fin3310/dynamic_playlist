@@ -7548,8 +7548,12 @@
       "taiwan"
     ],
     "is_practicing": false,
-    "play_count": 1,
+    "play_count": 2,
     "play_history": [
+      {
+        "date": "2026-12-08",
+        "url": ""
+      },
       {
         "date": "2026-07-26",
         "url": "https://www.youtube.com/watch?v=SZknLTkQBcE&t=9904s"
@@ -9352,8 +9356,13 @@
       "taiwanese"
     ],
     "is_practicing": false,
-    "play_count": 0,
-    "play_history": [],
+    "play_count": 1,
+    "play_history": [
+      {
+        "date": "2026-12-08",
+        "url": ""
+      }
+    ],
     "added_date": "2026-07-01"
   },
   {
