@@ -5547,8 +5547,12 @@
       "pop"
     ],
     "is_practicing": false,
-    "play_count": 2,
+    "play_count": 3,
     "play_history": [
+      {
+        "date": "2026-12-10",
+        "url": ""
+      },
       {
         "date": "2026-07-30",
         "url": "https://www.youtube.com/watch?v=-Cx_2wVwpzM&t=5863s"
