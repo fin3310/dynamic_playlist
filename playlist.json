@@ -1294,8 +1294,12 @@
       "hatsune miku"
     ],
     "is_practicing": false,
-    "play_count": 2,
+    "play_count": 3,
     "play_history": [
+      {
+        "date": "2026-12-10",
+        "url": ""
+      },
       {
         "date": "2026-10-01",
         "url": "https://www.youtube.com/watch?v=MGlj5rowpqM&t=3910s"
