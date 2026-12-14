@@ -5218,6 +5218,30 @@
     "added_date": "2026-10-20"
   },
   {
+    "id": "12741f46",
+    "title": "いのちの名前",
+    "artist": "木村弓",
+    "language": "日文",
+    "tags": [
+      "日文",
+      "日語流行"
+    ],
+    "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/51/2b/31/512b3108-8c4e-4b43-63f7-e8ce4d7e3ee0/TKCA-72166.jpg/300x300bb.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=kHIu-nXWGaI",
+    "note": "",
+    "has_checked_lastfm": true,
+    "raw_lastfm_tags": [],
+    "is_practicing": false,
+    "play_count": 1,
+    "play_history": [
+      {
+        "date": "2026-12-10",
+        "url": "https://www.youtube.com/watch?v=q8Q0thZrQIk&t=1516s"
+      }
+    ],
+    "added_date": "2026-12-14"
+  },
+  {
     "id": "31b1470e",
     "title": "我睡不著",
     "artist": "守夜人",
