@@ -346,7 +346,7 @@
     "play_history": [
       {
         "date": "2026-12-15",
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=3Dz06A2Rghw&t=2938s"
       }
     ],
     "added_date": "2026-07-01"
@@ -1923,13 +1923,8 @@
     "has_checked_lastfm": true,
     "raw_lastfm_tags": [],
     "is_practicing": false,
-    "play_count": 1,
-    "play_history": [
-      {
-        "date": "2026-12-15",
-        "url": ""
-      }
-    ],
+    "play_count": 0,
+    "play_history": [],
     "added_date": "2026-07-01"
   },
   {
@@ -1984,7 +1979,7 @@
     "play_history": [
       {
         "date": "2026-12-15",
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=3Dz06A2Rghw&t=3491s"
       },
       {
         "date": "2026-10-01",
@@ -4194,7 +4189,7 @@
     "play_history": [
       {
         "date": "2026-12-15",
-        "url": "https://youtu.be/3Dz06A2Rghw"
+        "url": "https://www.youtube.com/watch?v=3Dz06A2Rghw&t=958s"
       },
       {
         "date": "2026-04-02",
