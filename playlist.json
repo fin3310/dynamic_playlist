@@ -9572,8 +9572,13 @@
       "2018"
     ],
     "is_practicing": false,
-    "play_count": 0,
-    "play_history": [],
+    "play_count": 1,
+    "play_history": [
+      {
+        "date": "2026-12-17",
+        "url": "https://youtu.be/by3qTpgY6Rg"
+      }
+    ],
     "added_date": "2026-07-01"
   },
   {
