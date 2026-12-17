@@ -9262,8 +9262,13 @@
     "has_checked_lastfm": true,
     "raw_lastfm_tags": [],
     "is_practicing": true,
-    "play_count": 0,
-    "play_history": [],
+    "play_count": 1,
+    "play_history": [
+      {
+        "date": "2026-12-17",
+        "url": ""
+      }
+    ],
     "added_date": "2026-11-18"
   },
   {
@@ -12966,8 +12971,13 @@
     "has_checked_lastfm": true,
     "raw_lastfm_tags": [],
     "is_practicing": false,
-    "play_count": 0,
-    "play_history": [],
+    "play_count": 1,
+    "play_history": [
+      {
+        "date": "2026-12-17",
+        "url": ""
+      }
+    ],
     "added_date": "2026-12-14"
   },
   {
