@@ -1183,8 +1183,12 @@
       "j-rock"
     ],
     "is_practicing": false,
-    "play_count": 1,
+    "play_count": 2,
     "play_history": [
+      {
+        "date": "2026-12-24",
+        "url": ""
+      },
       {
         "date": "2026-11-27",
         "url": "https://www.youtube.com/watch?v=sdg_UivU5hA&t=4787s"
