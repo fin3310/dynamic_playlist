@@ -2452,8 +2452,12 @@
     "has_checked_lastfm": true,
     "raw_lastfm_tags": [],
     "is_practicing": false,
-    "play_count": 1,
+    "play_count": 2,
     "play_history": [
+      {
+        "date": "2026-12-29",
+        "url": "https://youtu.be/yLA1u8Gw3Us"
+      },
       {
         "date": "2026-10-01",
         "url": "https://www.youtube.com/watch?v=MGlj5rowpqM&t=1805s"
