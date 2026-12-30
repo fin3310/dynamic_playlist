@@ -10227,6 +10227,29 @@
     "added_date": "2026-11-18"
   },
   {
+    "id": "45e2aa6e",
+    "title": "離開我的依賴",
+    "artist": "王艷薇",
+    "language": "中文",
+    "tags": [
+      "中文"
+    ],
+    "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/58/a3/9658a393-ffd7-d652-600f-727ab3955f25/4710679451862.png/300x300bb.jpg",
+    "youtube_url": "https://www.youtube.com/watch?v=p13tH7Etlzc",
+    "note": "",
+    "has_checked_lastfm": true,
+    "raw_lastfm_tags": [],
+    "is_practicing": false,
+    "play_count": 1,
+    "play_history": [
+      {
+        "date": "2026-12-29",
+        "url": "https://www.youtube.com/watch?v=yLA1u8Gw3Us&t=2899s"
+      }
+    ],
+    "added_date": "2026-12-30"
+  },
+  {
     "id": "8ca6cca5",
     "title": "chandelier",
     "artist": "SIA",
